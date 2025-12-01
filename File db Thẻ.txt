@@ -1,0 +1,32 @@
+create database parking_card;
+use parking_card;
+
+CREATE TABLE user (
+  `id` varchar(50) NOT NULL,
+  `full_name` varchar(255) NOT NULL,
+  `dob` varchar(50) NOT NULL,
+  `phone` varchar(50) NOT NULL,
+  `car_number` varchar(50) NOT NULL,
+  `money` int(11) DEFAULT '0',
+  `status` int(11) DEFAULT '0',
+  `is_delete` int(11) DEFAULT '0',
+  `public_key` blob,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`)
+);
+
+
+CREATE TABLE `history_input_output` (
+  `id` bigint(20) NOT NULL AUTO_INCREMENT,
+  `time` timestamp NOT NULL,
+  `type` int(11) NOT NULL,
+  `money` double DEFAULT NULL,
+  `car_number` varchar(50) NOT NULL,
+  `user_id` varchar(50) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `fk_user_id` (`user_id`),
+  CONSTRAINT `fk_user_id` FOREIGN KEY (`user_id`) REFERENCES user (`id`) ON DELETE CASCADE
+) 
+
+

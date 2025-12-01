@@ -1,0 +1,56 @@
+###########################################################
+# 🔥 Ignore toàn bộ build/output để repo gọn nhẹ
+###########################################################
+/AppJava/build/
+/AppJava/dist/
+/AppJava/mysql-data/
+/AppJava/nbproject/private/
+/AppJava/nbproject/genfiles.properties
+/AppJava/nbproject/private.xml
+/AppJava/nbproject/private.properties
+
+/Applet/bin/
+
+###########################################################
+# IDE Files
+###########################################################
+# IntelliJ
+/AppJava/.idea/
+/AppJava/*.iml
+
+# NetBeans
+/AppJava/nbproject/private/
+*.class
+
+###########################################################
+# Database + Socket + Runtime files
+###########################################################
+**/mysql-data/
+*.sock
+*.pid
+*.cnf
+*.err
+
+###########################################################
+# File tạm hệ điều hành
+###########################################################
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+###########################################################
+# File tạm Office/backup/autosave
+###########################################################
+~$*.docx
+~lock*#
+*.tmp
+*.bak
+*.swp
+*.cache
+
+###########################################################
+# Chỉ giữ SOURCE CODE & docker compose
+###########################################################
+!AppJava/src/
+!Applet/src/
+!docker-compose.yml
